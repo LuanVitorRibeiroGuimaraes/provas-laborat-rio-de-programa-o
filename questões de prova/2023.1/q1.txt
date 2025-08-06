@@ -1,0 +1,2 @@
+Caminho relativo é o caminho a partir do diretório atual
+Caminho absoluto é o caminho a partir do diretório raiz
